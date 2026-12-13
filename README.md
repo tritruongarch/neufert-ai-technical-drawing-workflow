@@ -1,57 +1,59 @@
 # Neufert AI Technical Drawing Workflow
 
-## Concept to Detail — Quy trình bản vẽ kỹ thuật AI theo Neufert
+## Concept to Detail — A Professional AI-Assisted Architectural Drawing System
 
-**Professional English framework · Human-led AI · Dimension-checked drawings**
+**Human-led AI · Neufert-based spatial intelligence · Dimension-checked drawings**
 
-Không gian này là hệ thống làm việc chuyên nghiệp cho kiến trúc sư và họa viên kỹ thuật: dùng AI để tăng tốc phân tích, phát triển phương án và kiểm tra bản vẽ, đồng thời dùng các nguyên tắc nhân trắc học, công năng và tổ chức không gian của Neufert làm tham chiếu thiết kế. Con người giữ quyền quyết định; AI không thay thế tiêu chuẩn, quy chuẩn địa phương, kỹ sư chuyên ngành hay trách nhiệm nghề nghiệp.
+This repository is a professional working system for architects and architectural technologists. It uses artificial intelligence to accelerate analysis, option development and drawing review, while applying Neufert-based principles of human scale, function and spatial organisation as a design reference.
 
-> **Core principle:** Concept đúng công năng trước, detail đúng cấu tạo sau; mọi kích thước phải truy vết được tới nguồn, bản vẽ và người phê duyệt.
+The architect remains responsible for every decision. AI does not replace local codes, licensed reference material, specialist engineering advice or professional judgement.
+
+> **Core principle:** Resolve function at concept stage, resolve construction at detail stage, and make every dimension traceable to a source, a drawing and an approver.
 
 ---
 
-## 1. Hai giai đoạn chính — Two Design Tracks
+## 1. Two Design Tracks
 
-| Giai đoạn | Mục tiêu | Đầu vào | Đầu ra | Cổng phê duyệt |
+| Stage | Purpose | Inputs | Outputs | Approval Gate |
 |---|---|---|---|---|
-| **Concept Design** | Định hình ý tưởng, công năng, tỷ lệ và trải nghiệm không gian | Brief, hiện trạng, quy hoạch, nhu cầu sử dụng, ngân sách | Sơ đồ công năng, mặt bằng concept, mặt cắt nguyên lý, phối cảnh, bảng diện tích, vật liệu định hướng | Chốt phương án, diện tích, lưới cột, cao độ và hướng phát triển |
-| **Detail Design** | Chuyển concept thành bản vẽ thi công rõ, phối hợp và kiểm chứng được | Concept đã duyệt, khảo sát, kết cấu, MEP, vật liệu, nhà sản xuất | Mặt bằng/mặt đứng/mặt cắt chi tiết, chi tiết cấu tạo, cửa, cầu thang, vệ sinh, bếp, trần, sàn, mái, chống thấm, bảng thống kê | Kiểm tra va chạm, kích thước, cao độ, vật liệu và khả năng thi công |
+| **Concept Design** | Define the idea, function, proportion and spatial experience | Brief, survey, planning constraints, user needs, budget | Zoning diagrams, concept plans, principle sections, 3D views, area schedule, material direction | Selected option, areas, structural grid, levels and development direction approved |
+| **Detail Design** | Convert the approved concept into clear, coordinated and buildable drawings | Approved concept, survey, structure, MEP, materials, manufacturer data | Detailed plans, elevations and sections, construction details, schedules and specifications | Clashes, dimensions, levels, materials and buildability checked |
 
-## 2. Quy trình tổng thể — End-to-End Workflow
+## 2. End-to-End Workflow
 
 ```mermaid
 flowchart LR
-    A[Brief & Survey] --> B[Concept Design]
+    A[Brief and Survey] --> B[Concept Design]
     B --> C{Concept Approval}
     C -->|Revise| B
     C -->|Approved| D[Design Development]
     D --> E[Detail Design]
-    E --> F[AI + Human QA/QC]
+    E --> F[AI and Human QA/QC]
     F -->|Issues found| E
     F -->|Passed| G[Issued Drawings]
 ```
 
-1. **Brief & Survey — Tiếp nhận và khảo sát:** xác định người dùng, công năng, giới hạn khu đất, pháp lý, hiện trạng và rủi ro.
-2. **Concept Design — Thiết kế ý tưởng:** tổ chức không gian, giao thông, ánh sáng, thông gió, tỷ lệ và hình khối.
-3. **Neufert Check — Kiểm tra tham chiếu:** đối chiếu lối đi, khoảng thao tác, cầu thang, cửa, bếp, vệ sinh và đồ nội thất với nguồn tham chiếu hợp lệ.
-4. **Design Development — Phát triển thiết kế:** khóa lưới cột, cao độ, trục, vật liệu chính và hệ thống kỹ thuật.
-5. **Detail Design — Thiết kế chi tiết:** vẽ cấu tạo theo lớp, điểm tiếp giáp, dung sai, phụ kiện và trình tự thi công.
-6. **Coordination — Phối hợp bộ môn:** kiểm tra kiến trúc với kết cấu, điện, nước, điều hòa, PCCC và nội thất.
-7. **QA/QC — Kiểm soát chất lượng:** AI rà soát tính nhất quán; kiến trúc sư kiểm tra nguồn, kích thước và quyết định cuối.
-8. **Issue — Phát hành:** đặt tên tệp, phiên bản, ngày phát hành, trạng thái bản vẽ và nhật ký thay đổi.
+1. **Brief and Survey:** Define users, functions, site limits, legal constraints, existing conditions and risks.
+2. **Concept Design:** Organise space, circulation, daylight, ventilation, proportion and massing.
+3. **Neufert Review:** Check circulation, operating clearances, stairs, doors, kitchens, bathrooms and furniture against a licensed reference.
+4. **Design Development:** Freeze the structural grid, levels, setting-out axes, principal materials and building services strategy.
+5. **Detail Design:** Draw construction layers, junctions, tolerances, fixings and installation sequence.
+6. **Coordination:** Reconcile architecture with structure, electrical, plumbing, HVAC, fire safety and interiors.
+7. **QA/QC:** Use AI for consistency review; the architect verifies sources, dimensions and final decisions.
+8. **Issue:** Control file names, revisions, issue dates, drawing status and change history.
 
-## 3. Vai trò của AI — AI Operating Model
+## 3. AI Operating Model
 
-AI được dùng như trợ lý phân tích và kiểm tra, không phải người ký duyệt bản vẽ.
+AI is an analysis and review assistant, not the drawing approver.
 
-- Tóm tắt brief, lập bảng yêu cầu và phát hiện thông tin còn thiếu.
-- Đề xuất phương án bố trí, so sánh ưu/nhược điểm và kịch bản sử dụng.
-- Lập checklist theo từng không gian, từng loại bản vẽ và từng chi tiết.
-- Rà soát mâu thuẫn giữa mặt bằng, mặt cắt, mặt đứng, bảng cửa và ghi chú.
-- Chuẩn hóa thuật ngữ tiếng Anh, tên layer, mã bản vẽ và mô tả chi tiết.
-- Ghi lại giả định, nguồn tham chiếu, câu hỏi mở và quyết định đã phê duyệt.
+- Summarise briefs, structure requirements and identify missing information.
+- Generate layout options and compare advantages, disadvantages and use scenarios.
+- Build checklists by room, drawing type and construction detail.
+- Detect inconsistencies between plans, sections, elevations, schedules and notes.
+- Standardise professional English terminology, layer names, drawing codes and detail descriptions.
+- Record assumptions, reference sources, open questions and approved decisions.
 
-### Khung prompt chuyên nghiệp — Professional Prompt Framework
+### Professional Prompt Framework
 
 ```text
 Role: Senior architectural technologist
@@ -64,34 +66,34 @@ Verification: List assumptions, conflicts, missing data and items
               requiring human approval. Do not invent dimensions.
 ```
 
-## 4. Nguyên tắc Neufert — Neufert-Based Principles
+## 4. Neufert-Based Principles
 
-- Thiết kế từ cơ thể người, hành vi sử dụng và khoảng thao tác thực tế.
-- Ưu tiên giao thông rõ, ít xung đột; không gian phụ trợ không phá vỡ không gian chính.
-- Kích thước phải đi cùng ngữ cảnh: người dùng, đồ đạc, thiết bị, vật liệu và dung sai thi công.
-- Không sao chép bảng biểu có bản quyền; luôn kiểm chứng bằng bản Neufert hợp lệ, tiêu chuẩn hiện hành và điều kiện dự án.
-- Khi Neufert, quy chuẩn địa phương và yêu cầu chủ đầu tư khác nhau, ghi rõ nguồn được chọn và lý do.
+- Design from the human body, user behaviour and real operating clearances.
+- Keep circulation clear and conflict-free; service spaces must support, not disrupt, principal spaces.
+- Read every dimension in context: user, furniture, equipment, material and construction tolerance.
+- Do not reproduce copyrighted Neufert tables. Verify decisions against a licensed edition, current standards and project conditions.
+- Where Neufert guidance, local regulations and client requirements differ, record the selected source and the reason.
 
-## 5. Cấu trúc tài liệu — Repository Structure
+## 5. Repository Structure
 
-- [`docs/01-concept-design.md`](docs/01-concept-design.md) — quy trình concept, đầu ra và checklist phê duyệt.
-- [`docs/02-detail-design.md`](docs/02-detail-design.md) — quy trình detail, cấu tạo và kiểm tra thi công.
-- [`docs/03-ai-qa-qc-checklist.md`](docs/03-ai-qa-qc-checklist.md) — checklist AI + con người cho QA/QC và phát hành bản vẽ.
-- Dự án liên quan: [Arch Tristan — Technical Drawing AI](https://github.com/tritruongarch/tristan)
+- [`docs/01-concept-design.md`](docs/01-concept-design.md) — concept process, deliverables and approval checklist.
+- [`docs/02-detail-design.md`](docs/02-detail-design.md) — detail process, construction logic and buildability checks.
+- [`docs/03-ai-qa-qc-checklist.md`](docs/03-ai-qa-qc-checklist.md) — AI and human QA/QC checklist for drawing issue.
+- Related project: [Arch Tristan — Technical Drawing AI](https://github.com/tritruongarch/tristan)
 
-## 6. Chuẩn đầu ra — Professional Deliverables
+## 6. Professional Deliverables
 
-- **Concept package:** brief, site analysis, zoning diagram, plans, sections, elevations, 3D views, area schedule, material direction.
-- **Detail package:** coordinated plans, enlarged plans, wall sections, construction details, door/window schedules, finishes schedule, specifications and revision log.
-- **Quality record:** assumptions log, reference log, clash/issue log, approval record and issued-drawing register.
+- **Concept package:** brief, site analysis, zoning diagram, plans, sections, elevations, 3D views, area schedule and material direction.
+- **Detail package:** coordinated plans, enlarged plans, wall sections, construction details, door and window schedules, finishes schedule, specifications and revision log.
+- **Quality record:** assumptions log, reference log, clash and issue log, approval record and issued-drawing register.
 
-## 7. Quy tắc an toàn nghề nghiệp — Professional Guardrails
+## 7. Professional Guardrails
 
-1. Không bịa kích thước, tiêu chuẩn, vật liệu hoặc thông số nhà sản xuất.
-2. Mọi đề xuất của AI phải được kiểm chứng trên bản vẽ gốc và tại hiện trường khi cần.
-3. Bản vẽ phát hành phải có phiên bản, trạng thái, người kiểm tra và ngày phê duyệt.
-4. Chi tiết liên quan kết cấu, PCCC, điện, chống thấm và an toàn phải có chuyên gia phụ trách xác nhận.
-5. Dữ liệu khách hàng và dự án chỉ đưa vào công cụ AI khi được phép và đã loại bỏ thông tin nhạy cảm.
+1. Never invent dimensions, standards, materials or manufacturer data.
+2. Verify every AI recommendation against the source drawings and, where required, the physical site.
+3. Issue drawings only with a revision, status, checker and approval date.
+4. Structure, fire safety, electrical systems, waterproofing and life-safety details require confirmation by the responsible specialist.
+5. Share client and project data with AI tools only where authorised and after removing sensitive information.
 
 ---
 
